@@ -12,5 +12,6 @@ Start at [trugs.ai](https://trugs.ai/), read the [plain-language overview](https
 - [TRUGS-RUNNER](https://github.com/TRUGS-LLC/TRUGS-RUNNER) — offer and record actions against a fixed graph.
 - [TRUGS-WEB](https://github.com/TRUGS-LLC/TRUGS-WEB) — describe folders and web sources as graphs and query them.
 - [TRUGS-STORE](https://github.com/TRUGS-LLC/TRUGS-STORE) — store graphs in memory, JSON files or PostgreSQL.
+- [TRUGS-ACCOUNTING-CALCULATOR](https://github.com/TRUGS-LLC/TRUGS-ACCOUNTING-CALCULATOR) — an accounting calculator in which every calculation is a TRUGS graph.
 
 Read [news from TRUGS LLC](https://trugs.ai/news/).
